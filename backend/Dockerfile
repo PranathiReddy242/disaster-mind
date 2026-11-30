@@ -12,6 +12,8 @@ COPY backend /app/backend
 COPY ml /app/ml
 COPY database /app/database
 
+RUN python /app/ml/train_severity_model.py
+
 WORKDIR /app/backend
 EXPOSE 8000
 
